@@ -63,7 +63,7 @@ export default function Home() {
 
   return (
     <>
-      <div className="flex min-h-screen w-full flex-col">
+      <div className="flex min-h-screen w-full flex-col bg-transparent">
         <header className="sticky top-0 z-10 flex h-16 items-center gap-4 border-b bg-card/80 px-4 backdrop-blur-sm md:px-6">
           <div className="flex items-center gap-2 font-semibold">
             <FunFightLogo className="h-6 w-6 text-primary" />
@@ -115,10 +115,10 @@ export default function Home() {
                       <span className="font-medium">{player.name}</span>
                     </div>
                     <Button
-                      size="sm"
+                      size="lg"
                       onClick={() => handleChallenge(player.name)}
                       aria-label={`Challenge ${player.name}`}
-                      className="bg-accent text-accent-foreground hover:bg-accent/90"
+                      className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90"
                     >
                       <Swords className="mr-2 h-4 w-4" />
                       Battle!
